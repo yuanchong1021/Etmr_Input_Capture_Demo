@@ -1,0 +1,23 @@
+D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\FLASH\BrowseInfo\board\clock_config.pbi: \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\board\clock_config.c \
+  D:\soft\IAR\arm\inc\c\stddef.h D:\soft\IAR\arm\inc\c\ycheck.h \
+  D:\soft\IAR\arm\inc\c\yvals.h D:\soft\IAR\arm\inc\c\DLib_Defaults.h \
+  D:\soft\IAR\arm\inc\c\DLib_Config_Normal.h \
+  D:\soft\IAR\arm\inc\c\DLib_Product.h D:\soft\IAR\arm\inc\c\ysizet.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\board\clock_config.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\drivers\inc\clock.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\device_registers.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\YTM32B1LE1\include\YTM32B1LE1.h \
+  D:\soft\IAR\arm\inc\c\stdint.h D:\soft\IAR\arm\inc\c\stdbool.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\CMSIS\Core\Include\core_cm0plus.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\CMSIS\Core\Include\cmsis_version.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\CMSIS\Core\Include\cmsis_compiler.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\CMSIS\Core\Include\cmsis_iccarm.h \
+  D:\soft\IAR\arm\inc\c\aarch32\iccarm_builtin.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\common\core_common.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\YTM32B1LE1\startup\system_YTM32B1LE1.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\YTM32B1LE1\include\YTM32B1LE1_features.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\YTM32B1LE1\startup\system_YTM32B1LE1.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\devassert.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\devices\status.h \
+  D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\..\platform\drivers\inc\..\src\clock\YTM32B1Lx\clock_YTM32B1Lx.h

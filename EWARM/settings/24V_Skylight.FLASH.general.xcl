@@ -1,0 +1,13 @@
+"D:\soft\IAR\arm\bin\armPROC.dll" 
+
+"D:\soft\IAR\arm\bin\armJLINK.dll" 
+
+"D:\project\YTM32B1LE15H0MFMR\24v_skylight\Etmr_Input_Capture_Demo\EWARM\FLASH\Exe\24V_Skylight.out" 
+
+--plugin="D:\soft\IAR\arm\bin\armbat.dll" 
+
+--flash_loader="D:\soft\IAR\arm/config/flashloader/YTMicro/FlashYTM32B1LE15.board" 
+
+
+
+
